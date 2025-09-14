@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="81cee1e24474494db6a8b1a7ca4afaaf" Name="Diagram1">
+        <EntityTypeShape EntityType="DatabaseModel1.Card" Width="1.5" PointX="0.75" PointY="7.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="DatabaseModel1.Cart" Width="1.5" PointX="3" PointY="2.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="DatabaseModel1.TransactionDetail" Width="1.5" PointX="5.25" PointY="5.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="DatabaseModel1.TransactionHeader" Width="1.5" PointX="3" PointY="5.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="DatabaseModel1.User" Width="1.5" PointX="0.75" PointY="2.25" IsExpanded="true" />
+        <AssociationConnector Association="DatabaseModel1.FK_Carts_ToCard" ManuallyRouted="false" />
+        <AssociationConnector Association="DatabaseModel1.FK_TransactionDetail_ToCard" ManuallyRouted="false" />
+        <AssociationConnector Association="DatabaseModel1.FK_Carts_ToUsers" ManuallyRouted="false" />
+        <AssociationConnector Association="DatabaseModel1.FK_TransactionDetail_ToTransactionHeader" ManuallyRouted="false" />
+        <AssociationConnector Association="DatabaseModel1.FK_TransactionHeader_ToUsers" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
